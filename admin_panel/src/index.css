@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand Primary & Accents */
+  --tn-primary-orange: #FF5200;      /* Warm Energetic Orange for CTAs */
+  --tn-primary-gradient: linear-gradient(135deg, #FF5200 0%, #FF7A00 100%);
+  --tn-accent-emerald: #10B981;     /* Pure Emerald for Veg Badges & Online Status */
+  --tn-accent-amber: #F59E0B;       /* Warm Amber for Ratings & Warnings */
+  
+  /* Surface & Backgrounds */
+  --tn-bg-app: #FAF9F6;             /* Warm Off-White (Soft on eyes) */
+  --tn-surface-card: #FFFFFF;        /* Crisp White for elevated cards */
+  --tn-glass-bg: rgba(255, 255, 255, 0.85); /* Glassmorphism background */
+  
+  /* Typography Colors */
+  --tn-text-main: #0F172A;          /* Deep Slate / Dark Charcoal */
+  --tn-text-muted: #64748B;         /* Soft Cool Grey for subtext */
+  
+  /* Borders & Shadows */
+  --tn-card-border: rgba(226, 232, 240, 0.6);
+  --tn-shadow-soft: 0 10px 30px -5px rgba(15, 23, 42, 0.06);
+  --tn-shadow-floating: 0 12px 32px 0 rgba(255, 82, 0, 0.25);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.tn-card {
+  background-color: var(--tn-surface-card);
+  border: 1px solid var(--tn-card-border);
+  box-shadow: var(--tn-shadow-soft);
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+body {
+  margin: 0;
+  background-color: var(--tn-bg-app);
+  color: var(--tn-text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
