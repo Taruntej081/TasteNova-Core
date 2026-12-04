@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Macra.in Brand Accents */
+  --macra-green-primary: #16A34A;
+  --macra-green-hover: #15803D;
+  --macra-green-soft: #DCFCE7;
+  
+  /* Text & Headlines */
+  --macra-text-dark: #0F172A;
+  --macra-text-body: #334155;
+  --macra-text-muted: #64748B;
+  
+  /* Backgrounds & Cards */
+  --macra-bg-white: #FFFFFF;
+  --macra-bg-offwhite: #F8FAFC;
+  --macra-bg-card: #F1F5F9;
+  --macra-border: #E2E8F0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes springPop {
+  0% { transform: scale(0.94) translateY(6px); opacity: 0; }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-spring-pop {
+  animation: springPop 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hide scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Green Add Button */
+.add-btn {
+  background: #FFFFFF;
+  color: #16A34A;
+  border: 1px solid #16A34A;
+  padding: 6px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(22, 163, 74, 0.1);
+  transition: all 0.2s ease;
+  user-select: none;
+}
+.add-btn:hover {
+  background: #16A34A;
+  color: #FFFFFF;
+}
+.add-btn:active {
+  transform: scale(0.95);
+}
+
+/* Kitchen Card */
+.kitchen-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  transition: all 0.2s ease;
+}
+.kitchen-card:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+html, body, #root {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden !important;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #F8FAFC;
+  color: #334155;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
