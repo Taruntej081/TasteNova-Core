@@ -38,12 +38,17 @@ The Admin Panel (`admin_panel`) oversees platform operations, compliance (statut
 
 ## Live Demo & Local Links
 
-> **Public Demo:** No public deployment URL is published yet. To deploy `user_web` to a public Vercel link, run:
+> **Temporary Public Demo Links** (via `localhost.run` SSH tunnels — active while the local servers & tunnels remain running):
+> - **User Web PWA**: https://85b3dd0fd53f57.app.lhr.life
+> - **Kitchen Dashboard**: https://108085e47997b1.app.lhr.life
+> - **Admin Panel**: https://7307f31569e1f4.app.lhr.life
+> - **ONDC Backend & Command Center**: https://ac4ee9a2ba2ffe.app.lhr.life
+>
+> For a **permanent** public deployment of `user_web`, run:
 > ```bash
 > vercel login
 > vercel --cwd user_web --prod
 > ```
-> *(Or expose your running local server temporarily with `ngrok http 3002`.)*
 
 | Service | Directory | Tech Stack | Local URL | Start Command |
 |---|---|---|---|---|
