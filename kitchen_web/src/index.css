@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Luxury Surface Layers */
+  --tn-luxury-black: #0B0E14;        /* Deep Obsidian Background */
+  --tn-surface-dark: #161B22;        /* Dark Glass Card Surface */
+  
+  /* Metallic Accents */
+  --tn-gold-primary: #D4AF37;        /* Champagne Gold */
+  --tn-gold-gradient: linear-gradient(135deg, #E6CA65 0%, #B8860B 100%);
+  
+  /* Text Layers */
+  --tn-text-gold: #F3E5AB;           /* Soft Muted Gold Header */
+  --tn-text-body: #94A3B8;           /* Muted Slate Body Subtext */
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulsePill {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.85; }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-pill {
+  animation: pulsePill 2s infinite ease-in-out;
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.tn-card {
+  background-color: rgba(22, 27, 34, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+body {
+  margin: 0;
+  background-color: #0B0E14;
+  color: #E2E8F0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* HIGH-PRECISION 80mm & A4 COMMERCIAL ESC/POS THERMAL INVOICE PRINT STYLES */
+@media print {
+  @page {
+    size: portrait;
+    margin: 10mm auto;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+  }
+
+  /* Hide entire web dashboard UI during printing */
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* Show only the centered printable receipt container */
+  #printable-thermal-receipt,
+  #printable-thermal-receipt * {
+    visibility: visible !important;
+  }
+
+  #printable-thermal-receipt {
+    position: relative !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 92mm !important;
+    padding: 16px !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: 'Courier New', Courier, monospace !important;
+    border: 2px solid #000000 !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide modal buttons and top close controls on printed paper */
+  .no-print {
+    display: none !important;
+    visibility: hidden !important;
+  }
+}
