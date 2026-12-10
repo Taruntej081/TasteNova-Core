@@ -6,6 +6,17 @@ See [`PRD.md`](./PRD.md) for the full product specification and [`schema.sql`](.
 
 ---
 
+## Live Public Demos (GitHub Pages)
+
+- **Demo Portal**: https://taruntej081.github.io/TasteNova-Core/
+- **User Web PWA**: https://taruntej081.github.io/TasteNova-Core/user-web/
+- **Kitchen Dashboard**: https://taruntej081.github.io/TasteNova-Core/kitchen-web/
+- **Admin Panel**: https://taruntej081.github.io/TasteNova-Core/admin-panel/
+
+> *(Note: The Node.js/Socket.io `ondc_backend` runs locally or on a Node host; the GitHub Pages links above serve the interactive frontend demos.)*
+
+---
+
 ## How TasteNova Works
 
 ![How TasteNova Works](./docs/assets/how-tastenova-works.jpg)
